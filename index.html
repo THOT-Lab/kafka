@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kafka</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..800;1,400..700&amp;family=Manrope:wght@400..800&amp;display=swap">
+<link rel="stylesheet" href="kafka.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">☰</button>
+  <a class="wordmark" href="#/" aria-label="Kafka, page d'entrée"><span class="logo-slot"></span></a>
+  <span class="tagline">Analyse des lois et des institutions</span>
+  <div class="langs" id="langs" role="group" aria-label="Langue"></div>
+</header>
+<div class="layout">
+  <nav id="nav" class="nav" aria-label="Chapitres"></nav>
+  <main id="main" class="main" tabindex="-1"></main>
+</div>
+<script src="data/modules.js"></script>
+<script src="data/etude-prealable.js"></script>
+<script src="data/entreprise.js"></script>
+<script src="kafka.js"></script>
+<script>
+  if (location.pathname.startsWith('/software-lab/kafka/')) {
+    const central = document.createElement('script');
+    central.src = '/retour-central.js';
+    central.dataset.gameId = 'kafka';
+    document.body.append(central);
+  }
+</script>
+</body>
+</html>
